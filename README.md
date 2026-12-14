@@ -45,4 +45,3 @@ python app.py --camera 1
 ### Atajos de teclado
 
 - `Esc` o `Q`: cerrar la aplicación.
-# Mood-Detector
